@@ -1,4 +1,5 @@
 # 1click Editor (Android)
+<img width="720" height="3357" alt="Screenshot_20261218_114058_1click Editor" src="https://github.com/user-attachments/assets/af0c9f3e-6e84-42a9-9e05-19e83aa23ec0" />
 
 One tap runs a three-pass engine: (1) analyse a small proxy, (2) decide what suits the footage, (3) render full-size with a 7-frame ring buffer. While it runs the app shows live colour wheels, histogram, vectorscope, camera path, tracker points, a before/after X-Ray wipe and the enhancements chosen. 3-4 optional pills (e.g. 9:16, Cinema Bokeh, 35mm Film) appear for the detected footage type.
 
